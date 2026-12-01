@@ -1,4 +1,4 @@
-BiocManager::install("proDA")
+dir.create("Figures", showWarnings = FALSE)
 library(readxl)
 library(dplyr)
 library(stringr)
