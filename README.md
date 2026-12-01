@@ -62,3 +62,7 @@ install.packages(c("readxl", "dplyr", "stringr", "tibble", "ggplot2", "tidyr",
 if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
 BiocManager::install(c("proDA", "ComplexHeatmap", "EnhancedVolcano"))
 ```
+
+## License
+
+This code is released under the MIT License — see [LICENSE](LICENSE).
