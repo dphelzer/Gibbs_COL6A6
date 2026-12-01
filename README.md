@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/35709064/README.md)
-# Skeletal muscle roteomics analysis of fetal develoment
+# Skeletal muscle proteomics analysis during fetal development
 
 Analysis code for Gibbs et al.
 
