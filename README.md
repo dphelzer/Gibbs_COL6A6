@@ -10,8 +10,8 @@ This repository contains the R script used to test how protein abundance changes
 | File | Description |
 |------------------------------------|------------------------------------|
 | `stage_effect_proDA.R` | Full analysis: filtering, proDA models, result tables, and figures |
-| `data/all fractions summed.xlsx` | Input protein intensities (sheet 4 = total) |
-| `data/ECM_annotation.xlsx` | Gene list used to label ECM proteins. |
+| `data/all_fractions_summed.xlsx` | Input protein intensities (sheet 4 = total) |
+| `data/matrisome_annotations.xlsx` | Gene list used to label ECM proteins. |
 | `results/proDA_res.xlsx` | Stage as a numeric covariate: per-protein slope, p-value, BH-adjusted p-value |
 | `results/pairwise_contrasts.xlsx` | Stage as a factor: all six pairwise stage contrasts, one sheet per comparison |
 
